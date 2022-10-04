@@ -1,7 +1,7 @@
 [Home](https://github.com/Holden03/Tech-Journal/wiki)
 <details>
 <summary>
-<a href="https://github.com/Holden03/Tech-Journal/wiki/SEC-110-01">SEC-110</a>
+<a href="https://github.com/Holden03/h-b/wiki/SEC-110">SEC-110</a>
 </summary>
 <ul>
 <li><a href="https://github.com/Holden03/Tech-Journal/wiki/Nmap-command-in-kali-linux">Nmap in Kali</a></li>
