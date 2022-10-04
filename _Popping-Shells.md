@@ -1,0 +1,1 @@
+* using ncat you can get into other IPs
