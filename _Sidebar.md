@@ -12,7 +12,7 @@
 </details>
 <details>
 <summary>
-<a href="https://github.com/Holden03/Tech-Journal/wiki/SYS-140">SYS-140</a>
+<a href="https://github.com/Holden03/h-b/wiki/SYS-140">SYS-140</a>
 </summary>
 <ul>
 <li><a href="https://github.com/Holden03/Tech-Journal/wiki/Processing-RAM-with-Volatility">Processing RAM with Volatility</a></li>
