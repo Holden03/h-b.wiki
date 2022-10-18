@@ -1,4 +1,4 @@
-[Home](https://github.com/Holden03/Tech-Journal/wiki)
+[Home](https://github.com/Holden03/h-b/wiki/Homepage)
 <details>
 <summary>
 <a href="https://github.com/Holden03/h-b/wiki/SEC-110">SEC-110</a>
