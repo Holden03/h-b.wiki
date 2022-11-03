@@ -5,7 +5,7 @@
 </summary>
 <ul>
 <li><a href="https://github.com/Holden03/h-b/wiki/Nmap">Nmap</a></li>
-<li><a href="https://github.com/Holden03/Tech-Journal/wiki/Lab-2">Metasploit</a></li>
+<li><a href="https://github.com/Holden03/h-b/wiki/Metasploit/a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/Popping-Shells">Popping Shells</a></li>
 
 </ul>
