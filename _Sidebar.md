@@ -11,6 +11,8 @@
 <li><a href="https://github.com/Holden03/h-b/wiki/exfil">Exfil</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/getshell">Get Shell</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/reverseshell">Reverse Shell</a></li>
+<li><a href="https://github.com/Holden03/h-b/wiki/lateralmovement">Lateral Movement</a></li>
+
 
 
 </ul>
