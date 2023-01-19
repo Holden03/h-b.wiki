@@ -1,3 +1,7 @@
+## What is the Point
+
+A backdoor Program is something that allows access to devices.
+
 ## Objective
 
 Download a legitimate program and add a backdoor to obtain remote access to a victim computer.
