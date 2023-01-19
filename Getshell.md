@@ -1,5 +1,6 @@
 # Getting a shell
 
+This lab is about getting information on other systems, it shows an example of what attackers can do in order to get data.
 
 # Objective
 
