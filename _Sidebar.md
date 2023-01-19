@@ -10,7 +10,7 @@
 <li><a href="https://github.com/Holden03/h-b/wiki/reverseshell">Reverse Shell</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/lateralmovement">Lateral Movement</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/persistance">Persistance</a></li>
-<summary>
+<ul>
 
 <details>
 <summary>
