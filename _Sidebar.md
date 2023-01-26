@@ -13,7 +13,7 @@
 <ul>
 
 
-<summary>
+
 <a href="https://github.com/Holden03/h-b/wiki/NET-150">NET-150</a>
 </summary>
 <ul>
