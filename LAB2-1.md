@@ -5,6 +5,8 @@ Tech Journal
 
 In this lab, we started the use of Packet Tracer and put simple connections between PCs and Switches and pinged the other PCs on that Switch.
 
+I didn't have any trouble with the lab.
+
 To deploy a workstation you go to end devices and choose the device you want. To do this with a switch it's Network Devices and the switches option at the bottom.
 
 Connecting the devices with cables is easy with the lighting image and that gives you a few choices of cables in this scenario we used Copper straight-through cables for the PC to switches along with copper cross-over cables between the switches
