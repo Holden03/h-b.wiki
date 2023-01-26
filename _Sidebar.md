@@ -19,3 +19,4 @@
 <ul>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB1-1">Lab1-1</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB2-1">Lab2-1</a></li>
+<li><a href="https://github.com/Holden03/h-b/wiki/LAB2-2">Lab2-2</a></li>
