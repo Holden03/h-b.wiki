@@ -19,7 +19,7 @@
 <ul>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB1-1">Lab1-1</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB2-1">Lab2-1</a></li>
-<li><a href="https://github.com/Holden03/h-b/wiki/LAB2-2">Lab2-2</a></li>
+<li><a href="https://github.com/Holden03/h-b/wiki/LAB-2-2">Lab2-2</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB3-2">Lab3-2</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB-3-1">Lab3-1</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB-4-1">Lab4-1</a></li>
