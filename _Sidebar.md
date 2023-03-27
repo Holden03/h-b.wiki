@@ -32,4 +32,5 @@
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB-9-2">Lab9-2</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB-10-1">Lab10-1</a></li>
 <li><a href="https://github.com/Holden03/h-b/wiki/LAB-10-2">Lab10-2</a></li>
+<li><a href="https://github.com/Holden03/h-b/wiki/LAB-11-1">Lab11-1</a></li>
 
